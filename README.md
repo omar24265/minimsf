@@ -27,7 +27,7 @@ The author accepts no liability for misuse.
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/minimsf.git
+git clone https://github.com/omar24265/minimsf.git
 cd minimsf
 chmod +x minimsf.py
 sudo ln -s "$(pwd)/minimsf.py" /usr/local/bin/mm
